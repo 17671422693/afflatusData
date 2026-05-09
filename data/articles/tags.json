@@ -1,0 +1,19 @@
+{
+  "list": [
+    {
+      "id": "tag-java",
+      "name": "Java",
+      "slug": "java"
+    },
+    {
+      "id": "tag-vue",
+      "name": "Vue",
+      "slug": "vue"
+    },
+    {
+      "id": "tag-随笔",
+      "name": "随笔",
+      "slug": "essay"
+    }
+  ]
+}

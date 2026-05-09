@@ -1,0 +1,184 @@
+{
+  "list": [
+    {
+      "id": "perm-dashboard",
+      "code": "dashboard:read",
+      "name": "查看工作台",
+      "type": "menu",
+      "method": "GET",
+      "path": "/pc/dashboard",
+      "description": "访问工作台页面"
+    },
+    {
+      "id": "perm-user-read",
+      "code": "user:read",
+      "name": "查看用户",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/v1/users",
+      "description": "获取用户列表"
+    },
+    {
+      "id": "perm-user-create",
+      "code": "user:create",
+      "name": "创建用户",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/v1/users",
+      "description": "创建新用户"
+    },
+    {
+      "id": "perm-user-update",
+      "code": "user:update",
+      "name": "更新用户",
+      "type": "api",
+      "method": "PUT",
+      "path": "/api/v1/users/:id",
+      "description": "更新用户信息"
+    },
+    {
+      "id": "perm-user-delete",
+      "code": "user:delete",
+      "name": "删除用户",
+      "type": "api",
+      "method": "DELETE",
+      "path": "/api/v1/users/:id",
+      "description": "删除用户"
+    },
+    {
+      "id": "perm-role-read",
+      "code": "role:read",
+      "name": "查看角色",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/v1/roles",
+      "description": "获取角色列表"
+    },
+    {
+      "id": "perm-role-create",
+      "code": "role:create",
+      "name": "创建角色",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/v1/roles",
+      "description": "创建新角色"
+    },
+    {
+      "id": "perm-role-update",
+      "code": "role:update",
+      "name": "更新角色",
+      "type": "api",
+      "method": "PUT",
+      "path": "/api/v1/roles/:id",
+      "description": "更新角色信息"
+    },
+    {
+      "id": "perm-role-delete",
+      "code": "role:delete",
+      "name": "删除角色",
+      "type": "api",
+      "method": "DELETE",
+      "path": "/api/v1/roles/:id",
+      "description": "删除角色"
+    },
+    {
+      "id": "perm-article-read",
+      "code": "article:read",
+      "name": "查看文章",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/v1/articles",
+      "description": "获取文章列表"
+    },
+    {
+      "id": "perm-article-create",
+      "code": "article:create",
+      "name": "创建文章",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/v1/articles",
+      "description": "创建新文章"
+    },
+    {
+      "id": "perm-article-update",
+      "code": "article:update",
+      "name": "更新文章",
+      "type": "api",
+      "method": "PUT",
+      "path": "/api/v1/articles/:id",
+      "description": "更新文章"
+    },
+    {
+      "id": "perm-article-delete",
+      "code": "article:delete",
+      "name": "删除文章",
+      "type": "api",
+      "method": "DELETE",
+      "path": "/api/v1/articles/:id",
+      "description": "删除文章"
+    },
+    {
+      "id": "perm-article-publish",
+      "code": "article:publish",
+      "name": "发布文章",
+      "type": "api",
+      "method": "PUT",
+      "path": "/api/v1/articles/:id/publish",
+      "description": "发布文章"
+    },
+    {
+      "id": "perm-category-create",
+      "code": "category:create",
+      "name": "创建分类",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/v1/categories",
+      "description": "创建新分类"
+    },
+    {
+      "id": "perm-category-update",
+      "code": "category:update",
+      "name": "更新分类",
+      "type": "api",
+      "method": "PUT",
+      "path": "/api/v1/categories/:id",
+      "description": "更新分类"
+    },
+    {
+      "id": "perm-category-delete",
+      "code": "category:delete",
+      "name": "删除分类",
+      "type": "api",
+      "method": "DELETE",
+      "path": "/api/v1/categories/:id",
+      "description": "删除分类"
+    },
+    {
+      "id": "perm-tag-create",
+      "code": "tag:create",
+      "name": "创建标签",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/v1/tags",
+      "description": "创建新标签"
+    },
+    {
+      "id": "perm-tag-update",
+      "code": "tag:update",
+      "name": "更新标签",
+      "type": "api",
+      "method": "PUT",
+      "path": "/api/v1/tags/:id",
+      "description": "更新标签"
+    },
+    {
+      "id": "perm-tag-delete",
+      "code": "tag:delete",
+      "name": "删除标签",
+      "type": "api",
+      "method": "DELETE",
+      "path": "/api/v1/tags/:id",
+      "description": "删除标签"
+    }
+  ]
+}

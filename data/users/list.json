@@ -1,0 +1,16 @@
+{
+  "list": [
+    {
+      "id": "admin-001",
+      "username": "admin",
+      "password": "e10adc3949ba59abbe56e057f20f883e",
+      "nickname": "管理员",
+      "email": "admin@example.com",
+      "avatar": "",
+      "status": 1,
+      "roleIds": ["role-admin"],
+      "createdAt": 1704067200000,
+      "updatedAt": 1704067200000
+    }
+  ]
+}
