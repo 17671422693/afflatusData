@@ -1,0 +1,107 @@
+{
+  "list": [
+    {
+      "id": "menu-dashboard",
+      "pid": null,
+      "title": "工作台",
+      "type": "route",
+      "path": "/pc/dashboard",
+      "icon": "icon-dashboard",
+      "permission": "dashboard:read",
+      "order": 1,
+      "visible": "pc",
+      "enabled": true,
+      "children": []
+    },
+    {
+      "id": "menu-article",
+      "pid": null,
+      "title": "内容管理",
+      "type": "directory",
+      "icon": "icon-content",
+      "order": 2,
+      "visible": "pc",
+      "enabled": true,
+      "children": [
+        {
+          "id": "menu-article-list",
+          "pid": "menu-article",
+          "title": "文章列表",
+          "type": "route",
+          "path": "/pc/article",
+          "icon": "icon-article",
+          "permission": "article:read",
+          "order": 1,
+          "visible": "pc",
+          "enabled": true,
+          "children": [
+            { "id": "btn-article-create", "code": "article:create", "title": "新建", "icon": "Plus", "order": 1 },
+            { "id": "btn-article-edit", "code": "article:update", "title": "编辑", "icon": "Edit", "order": 2 },
+            { "id": "btn-article-delete", "code": "article:delete", "title": "删除", "icon": "Delete", "order": 3 },
+            { "id": "btn-article-publish", "code": "article:publish", "title": "发布", "icon": "Send", "order": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-system",
+      "pid": null,
+      "title": "系统管理",
+      "type": "directory",
+      "icon": "icon-setting",
+      "order": 99,
+      "visible": "pc",
+      "enabled": true,
+      "children": [
+        {
+          "id": "menu-user",
+          "pid": "menu-system",
+          "title": "用户管理",
+          "type": "route",
+          "path": "/pc/user",
+          "icon": "icon-user",
+          "permission": "user:read",
+          "order": 1,
+          "visible": "pc",
+          "enabled": true,
+          "children": [
+            { "id": "btn-user-create", "code": "user:create", "title": "新建", "icon": "Plus", "order": 1 },
+            { "id": "btn-user-delete", "code": "user:delete", "title": "删除", "icon": "Delete", "order": 2 }
+          ]
+        },
+        {
+          "id": "menu-role",
+          "pid": "menu-system",
+          "title": "角色管理",
+          "type": "route",
+          "path": "/pc/role",
+          "icon": "icon-role",
+          "permission": "role:read",
+          "order": 2,
+          "visible": "pc",
+          "enabled": true,
+          "children": [
+            { "id": "btn-role-create", "code": "role:create", "title": "新建", "icon": "Plus", "order": 1 },
+            { "id": "btn-role-delete", "code": "role:delete", "title": "删除", "icon": "Delete", "order": 2 }
+          ]
+        },
+        {
+          "id": "menu-menu",
+          "pid": "menu-system",
+          "title": "菜单管理",
+          "type": "route",
+          "path": "/pc/menu",
+          "icon": "icon-menu",
+          "permission": "menu:read",
+          "order": 3,
+          "visible": "pc",
+          "enabled": true,
+          "children": [
+            { "id": "btn-menu-create", "code": "menu:create", "title": "新建", "icon": "Plus", "order": 1 },
+            { "id": "btn-menu-delete", "code": "menu:delete", "title": "删除", "icon": "Delete", "order": 2 }
+          ]
+        }
+      ]
+    }
+  ]
+}

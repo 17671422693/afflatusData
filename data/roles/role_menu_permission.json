@@ -1,0 +1,5 @@
+{
+  "list": [
+    { "roleId": "role-admin", "menuId": "*", "buttonCode": "*", "hasPermission": true }
+  ]
+}
